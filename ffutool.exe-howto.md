@@ -1,8 +1,8 @@
-## Screenshot:
+## Screenshot
 
 ![image](https://user-images.githubusercontent.com/12032735/221677971-a0beb730-b3b3-463f-95d8-49839c2df966.png)
 
-## Usage: 
+## Usage
 
        FFUTool -flash <path to FFU file to apply to disk>
        
