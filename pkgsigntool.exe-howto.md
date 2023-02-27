@@ -12,4 +12,4 @@ pkgsigntool.exe < command >   < parameters >
 
 ## Info 	 
 
-Run pkgsigntool.exe <command> /? to check command line parameters for each command
+Run pkgsigntool.exe < command > /? to check command line parameters for each command
