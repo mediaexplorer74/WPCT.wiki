@@ -98,8 +98,12 @@ Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir
 
 ## Examples:
 
-		FeatureMerger C:\PreMergeFMs\OEMFM.xml C:\MergedPackages 8.0.0.1 C:\MergedFMs /Languages:en-us;de-de 
+FeatureMerger C:\PreMergeFMs\OEMFM.xml C:\MergedPackages 8.0.0.1 C:\MergedFMs /Languages:en-us;de-de 
+
 /Resolutions:480x800;720x1280;768x1280;1080x1920  /variables:_cputype=arm;buildtype=fre;releasetype=production
 
-		FeatureMerger C:\FMFileList.xml C:\MergedPackages 8.0.0.1 C:\MergedFMs /InputFMDir:C:\PreMergeFMs /MergePackageRootReplacement:$(MSPackageRoot)\Merged /variables:_cputype=arm;buildtype=fre
+
+FeatureMerger C:\FMFileList.xml C:\MergedPackages 8.0.0.1 C:\MergedFMs /InputFMDir:C:\PreMergeFMs 
+
+/MergePackageRootReplacement:$(MSPackageRoot)\Merged /variables:_cputype=arm;buildtype=fre
 
