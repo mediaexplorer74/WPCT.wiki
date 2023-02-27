@@ -1,7 +1,8 @@
-## Usage:
+## Usage
+
 secwimtool <command> <arguments>
 
-## Commands:
+## Commands
    -?
 
    -build
