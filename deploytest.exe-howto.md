@@ -1,7 +1,7 @@
 ## DeployTest
     Deploys test packages and dependencies.
 
-## Usage:
+Usage:
     DeployTest -out <OutputPath> -root <BinaryRoot> -pkg <PkgName>
                [-pkgfile <PkgFile>] [-altroot <AltRoot>] 
                [-cache <CacheDir>] [MACRO=<value>] [MACRO2=<value2>] ...
@@ -49,7 +49,8 @@
    
     -robocopy <Options> : [Ignored] Overrides the default RoboCopy options.
 
-## Usage: 
+## Usage
+ 
    DeployTest -GenerateGeneralCache -out <OutputPath> -root <PhoneBuildPath>
 
     -GenerateGeneralCache: The general cache files are generated when this option is on.
