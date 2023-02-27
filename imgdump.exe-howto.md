@@ -1,4 +1,4 @@
-## Usage: 
+## Usage
 
 ImgDump <ImageFileName> <OutputFile> [All] [Metadata] [Partitions] [Packages] [Packages:Summary] [CertificatesOnly] [Subdirectories]
 
@@ -24,7 +24,7 @@ OutputFile- File to output report
 
 [Subdirectories]- Optional: Process all images matching <ImageFileName> in subdirectories.
 
-## Examples:
+## Examples
 		ImgDump flash.ffu Dump.txt
 
 		ImgDump flash.ffu Dump.txt Metadata
