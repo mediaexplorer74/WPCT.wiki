@@ -1,4 +1,4 @@
-## FeatureMerger Usage Description:
+## FeatureMerger Usage Description
 
 >> Required parameter 'InputFile' was not assigned a value
 
@@ -96,7 +96,7 @@ Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir
 
 
 
-## Examples:
+## Examples
 
 FeatureMerger C:\PreMergeFMs\OEMFM.xml C:\MergedPackages 8.0.0.1 C:\MergedFMs /Languages:en-us;de-de 
 
