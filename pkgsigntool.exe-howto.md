@@ -1,6 +1,6 @@
 ## Usage 
 
-pkgsigntool.exe <command> <parameters>
+pkgsigntool.exe < command >   < parameters >
 
  	 Available command:
  	
