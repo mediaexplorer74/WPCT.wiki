@@ -1,6 +1,6 @@
 ## Usage
 
-secwimtool <command> <arguments>
+secwimtool < command > < arguments >
 
 ## Commands
    -?
@@ -11,4 +11,4 @@ secwimtool <command> <arguments>
 
    -replacecat
 
-run secwimtool <command> -? for per-command help.
+run secwimtool < command > -?  for per-command help.
