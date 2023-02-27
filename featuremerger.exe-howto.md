@@ -4,21 +4,21 @@
 
 Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir [/InputFMDir:x] [/Critical:x] [/FMID:x] [/Languages:x] [/Resolutions:x] [/MergePackageRootReplacement:x] [/OwnerType:x] [/OwnerName:x] [[+|-]Incremental] [[+|-]Compress] [[+|-]ConvertToCBS] [/variables:x] [/?]
 
-  InputFileъъъъъъъъъъъъъ Specify the input file. Can be either a FMFileList XML
+  InputFile             Specify the input file. Can be either a FMFileList XML
 
                          file or a single Feature Manifest XML file.. Values:
 
                          free text
 
-  OutputPackageDirъъъъъъ Directory where merged packages will be placed..
+  OutputPackageDir       Directory where merged packages will be placed..
 
                          Values: free text
 
-  OutputPackageVersionъъ Version string in the form of <major>.<minor>.<qfe>.<b
+  OutputPackageVersion   Version string in the form of <major>.<minor>.<qfe>.<b
 
                          uild>. Values: free text
 
-  OutputFMDirъъъъъъъъъъъ Directory where Feature Manifests will be place. 
+  OutputFMDir            Directory where Feature Manifests will be place. 
 
                          Feature Manifests are generated with the same file
 
@@ -26,27 +26,27 @@ Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir
 
                          text
 
-  [/InputFMDir]ъъъъъъъъъ Directory where source Feature Manifests can be found.
+  [/InputFMDir]          Directory where source Feature Manifests can be found.
 
                          Required with FMFileList XML file.. Values: free text;
 
                          default= 
 
-  [/Critical]ъъъъъъъъъъъ Reserved. Values: free text; default= 
+  [/Critical]            Reserved. Values: free text; default= 
 
-  [/FMID]ъъъъъъъъъъъъъъъ Required short ID for Feature Manifest used in merged
+  [/FMID]                Required short ID for Feature Manifest used in merged
 
                          package name to ensure features from different FM
 
                          files don't collid.. Values: free text; default= 
 
-  [/Languages]ъъъъъъъъъъ Supported UI language identifier list, separated by
+  [/Languages]           Supported UI language identifier list, separated by
 
                          ';'. Required with single FM as InputFile.. Values:
 
                          free text; default= 
 
-  [/Resolutions]ъъъъъъъъ Supported resolutions identifier list, separated by
+  [/Resolutions]         Supported resolutions identifier list, separated by
 
                          ';'. Required with single FM as InputFile.. Values:
 
@@ -58,17 +58,17 @@ Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir
 
                          in the package paths.. Values: free text; default= 
 
-  [/OwnerType]ъъъъъъъъъъ Resulting Package owner type: Microsoft or OEM. 
+  [/OwnerType]          Resulting Package owner type: Microsoft or OEM. 
 
                          Ignored when specifying FM File List. Values: free
 
                          text; default= 
 
-  [/OwnerName]ъъъъъъъъъъ Name of package owner.  Ignored when specifying FM
+  [/OwnerName]          Name of package owner.  Ignored when specifying FM
 
                          File List. Values: free text; default= 
 
-  [Incremental]ъъъъъъъъъ Specifies to only remerge existing merged packages
+  [Incremental]         Specifies to only remerge existing merged packages
 
                          when one of the sources packages has changed. Default
 
@@ -76,23 +76,23 @@ Usage: featuremerger InputFile OutputPackageDir OutputPackageVersion OutputFMDir
 
                          default= False
 
-  [Compress]ъъъъъъъъъъъъ Specifies to compress merged packages.. Values:
+  [Compress]             Specifies to compress merged packages.. Values:
 
                          precede by [+] or [-]; default= False
 
-  [ConvertToCBS]ъъъъъъъъ Convert all output to CBS.  Default is SPKG and no CBS
+  [ConvertToCBS]          Convert all output to CBS.  Default is SPKG and no CBS
 
                          packages allowed in FMs. Values: precede by [+] or
 
                          [-]; default= False
 
-  [/variables]ъъъъъъъъъъ Additional variables used in the project file,
+  [/variables]           Additional variables used in the project file,
 
                          syntax:<name>=<value>;<name>=<value>;.... Values: free
 
                          text; default= 
 
-  [/?]ъъъъъъъъъъъъъъъъъъ Displays this usage string
+  [/?]                   Displays this usage string
 
 
 
