@@ -6,7 +6,8 @@ Usage:
                [-pkgfile <PkgFile>] [-altroot <AltRoot>] 
                [-cache <CacheDir>] [MACRO=<value>] [MACRO2=<value2>] ...
 
-## Parameters:
+Parameters:
+
     -out <OutputPath>   : Directory for output files.
    
     -root <BinaryRoot>  : Location of Binary Root. If you specify multiple paths,
