@@ -14,23 +14,22 @@ OemCustomizationTool.exe     <Customization File> <Config File Directory> [/outp
 
 Parameters:
 
- <Customization File>       Required. The path to the Customization XML file. 
+<Customization File>   Required. The path to the Customization XML file. 
 
-                           If drawing from multiple sources, this file must 
+                        If drawing from multiple sources, this file must 
 
-                            include the other Customization XMLs. If a 
+                        include the other Customization XMLs. If a 
 
-                            customization is repeated in multiple files in the 
+                        customization is repeated in multiple files in the 
 
-                            include hierarchy, the last one in the hierarchy wins.
+                        include hierarchy, the last one in the hierarchy wins.
 
-                            Environment variables should be quoted with the percent 
+                        Environment variables should be quoted with the percent 
 
-                           sign character, e.g., %CUSTOM_PATH%.
+                        sign character, e.g., %CUSTOM_PATH%.
 
  	
-
- <Config File Directory>    Required. The path to the directory which contains Config 
+<Config File Directory>    Required. The path to the directory which contains Config 
 
                             XML files. All *.xml files in this directory are processed. 
 
@@ -44,35 +43,35 @@ Parameters:
 
                            
 
-/output=Output Directory   Optional. The path to the directory where the output package(s)
+/output=Output Directory  Optional. The path to the directory where the output package(s)
 
-                            should be saved. Default location is present working directory.
+                        should be saved. Default location is present working directory.
 
-                            Environment variables should be quoted with the percent 
+                        Environment variables should be quoted with the percent 
 
-                           sign character, e.g., %CUSTOM_PATH%.
+                        sign character, e.g., %CUSTOM_PATH%.
 
                             
 
- /version=Version String    Optional. Specifies the version of the package using the format 
+/version=Version String    Optional. Specifies the version of the package using the format 
 
                             "<major>.<minor>.<hotfix>.<build>". Default is "0.0.0.0".
 
                             
 
- /warnOnMappingNotFound     Optional. If a setting in the CustomizationXML does not have a 
+/warnOnMappingNotFound     Optional. If a setting in the CustomizationXML does not have 
 
-                            corresponding mapping in the ConfigXML, the tool will raise an 
+                         a corresponding mapping in the ConfigXML, the tool will raise 
 
-                            exception and stop processing by default. If this option is 
+                          an exception and stop processing by default. If this option 
 
-                           specified, the tool will issue a warning and continue processing.
+                   is specified, the tool will issue a warning and continue processing.
 
                            
 
- /diagnostic                Optional. Enable verbose debugging messages to console. Default 
+/diagnostic             Optional. Enable verbose debugging messages to console. Default 
 
-                           is disabled.
+                        is disabled.
 
 [OCT|Program.Main()]: Exiting. Try again with the expected parameters.
 
